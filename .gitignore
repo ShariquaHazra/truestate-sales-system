@@ -1,0 +1,26 @@
+# Data files
+backend/data/sales_data.csv
+*.csv
+data/
+
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+
+# System files
+.DS_Store
+
+# Logs
+*.log
+
+# Build outputs
+build/
+dist/
+out/
+
+# IDE
+.vscode/
+.idea/
